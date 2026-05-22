@@ -1,0 +1,6 @@
+{
+  "name": "Telegram Live Countdown Bot",
+  "description": "A robust Python-based Telegram countdown bot that edits messages in real-time, featuring a simulated interactive dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
